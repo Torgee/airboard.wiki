@@ -1,1 +1,87 @@
-#ToDo
+# ToDo
+
+## Ordered List
+
+1. Get the build mechanisms running for the simple data simulator
+ 1. Create Makefile
+ 1. Get Debugging to work
+ 1. Find out how to properly link to dependencies (in linux only at first)
+1. Implement threading using C++11  threading
+ 1. This is primarily for sensor polling (which is used for the simulated sensor)
+ 1. Will also come into effect for the receiving side of a connection, especially for intra-process communication with callbacks
+1. Implement rudimentary access to the basic sensor data simulator
+ 1. Using IPC (hopefully 1-to-n communication is not hard to do)
+ 1. This should consider to be easily swappable to a real sensor(-system) (which is basically a given with IPC)
+1. Implement very simple (console?) output for the sensor data
+ - Note: That there is in fact a simulator providing the data should not matter at this point, i.e. this simple visualization should connect to some IPC, which both simulator and real sensor-driver will use. Which one to connect to should be configurable.
+ - Use python for this
+1. Add command line arguments to switch between constant value and random values for the simple simulator
+1. Use googles protobuf or similar for data sending
+ - Important when exchanging data between different languages
+ - Not really important in regards to exchanging data between different machines, as currently only localhost communication is considered
+1. Write up some documentation for the simple simulator
+ 1. This includes steps on how to get things working, eventually in a separate resource
+1. Move simulation implementation to a standalone (C++-)library
+ 1. This includes to get compiling working with linking
+ 1. Also needs decision on how to handle the process of compiling, copying and then using libs
+  - Problem here: where are differences for temporary builds and final install, this should be covered by general programming style-guides/conventions
+
+## Unordered List
+
+- Check up on ./configure, make, make install
+ - Look at e.g. the corresponding zeromq files
+- evaluate data-management solutions 
+ - i.e. possibilities to store/access/find data sets of generated or recorded offline data to either post-process or refeed into the system
+- elaborate means to access the offline data in a way similar to real/online measurements
+ - In the end, that just means to write a tool that reads offline data and provides them with the same mechanisms that the online simulator and the hardware driver use
+ - Eventually, access to data could be possibly be either timing dependant (time goes by even when not polling the data), or independant, for debugging 
+- graphical data visualization (using the same way of access as the rudimentary visualization) 
+ - offline and online visualization! 
+- look more into 'imusim' and see if that can be used or if there are critical limitations 
+- generate appropriate data to simulate movements of a 6DOF imu as follows: 
+ - exact data for positions with high sampling rate 
+ - blurred (gauss?) version of the above, eventually as on-the-fly option 
+ - Note: generate at least some movements as a close-loop, to be able to run them indefinitely
+ - Note: the invensense MPU6050 integrates 'motion fusion', so the final orientation is directly available. Raw data of the accelerometers may still be needed.
+- Improve logo
+ - Also, derive icon from logo 
+- a nice addon would be to have the possibility to have an interactive visualization of the current IMU position which allows to move the imu virtually through mouse/keybord (or other) input. This could be useful to have a more immersive way to test the effects of imu input
+ - Care for the imu driver triggering actions on this kind of interactive simulator! IMUCeption!!!
+- Check up on progress in available sensors, especially on pose estimation with RFID
+- Chechuot “atom” text editor
+- use github to push the git repo to 
+- Checkout 'gollum', as git based wiki, and its ability to be used distributively
+ - Alternatively, use gitit as git-based wiki (and probably migrate this file and others)
+- setup buildbot (or similar) for deployment, testing, and so on
+- look into using trac or github for issues
+- look into some more android apps that work with the programs used for development
+- doxygen or alternatives (reStructuredText?) for documentation
+- Evaluate the 'high level' c++ interface for zeromq
+- Develop a way to make parametrization for finger-pose detection/interpretation
+ - e.g. how many different sections, how wide, how deep etc
+ - Parametric surface description?
+- Eventually change build mechanics from make to e.g. cmake or waf
+ - qmake and autotools are not really considered
+ - Also look into 'Dart' from KitWare
+- See into how to manage dependencies depending (…) on the target platform/OS
+ - e.g. dlls for windows, su for linux
+- Support for mobile devices?
+ - Android (priority)
+ - Raspberry Pi (already working for raspbian?)
+ - iOS (who does really care)
+- Keep track of the development of Khronos Groups StreamInput
+- (sensor-) data interpolation
+ - Sensors with equidistant sampling rate vs. (somewhat) unpredictable measurement- timestamps
+
+## Done
+
+- setup git as version control system
+- setup bugs everywhere as distributed issue manager 
+- First pass of logo as svg
+- Basic sensor simulator is working, sending a stream of fixed values over ipc (zmq)
+ - Provides a stream of double values as a localhost ipc and tcp based (zmq-)publisher
+- Implement a very simple sensor data simulator, i.e. one that constantly delivers/reports the same static values
+ - First implementation will use a simple sensor that provides a single channel of raw double values
+  - Value will be constant at first
+ - This functionality will be time critical later, so use C++ here
+ - This top incorporates some of the following steps, i.e. build mechanisms, threading and communication
