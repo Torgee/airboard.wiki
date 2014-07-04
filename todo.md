@@ -82,6 +82,6 @@
  - Provides a stream of double values as a localhost ipc and tcp based (zmq-)publisher
 - Implement a very simple sensor data simulator, i.e. one that constantly delivers/reports the same static values
  - First implementation will use a simple sensor that provides a single channel of raw double values
-  - Value will be constant at first
+   - Value will be constant at first
  - This functionality will be time critical later, so use C++ here
  - This top incorporates some of the following steps, i.e. build mechanisms, threading and communication
