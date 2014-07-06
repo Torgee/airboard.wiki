@@ -2,23 +2,12 @@
 
 ## Ordered List
 
-1. Get the build mechanisms running for the simple data simulator
- 1. Create Makefile
- 1. Get Debugging to work
- 1. Find out how to properly link to dependencies (in linux only at first)
-1. Implement threading using C++11  threading
- 1. This is primarily for sensor polling (which is used for the simulated sensor)
- 1. Will also come into effect for the receiving side of a connection, especially for intra-process communication with callbacks
-1. Implement rudimentary access to the basic sensor data simulator
- 1. Using IPC (hopefully 1-to-n communication is not hard to do)
- 1. This should consider to be easily swappable to a real sensor(-system) (which is basically a given with IPC)
-1. Implement very simple (console?) output for the sensor data
- - Note: That there is in fact a simulator providing the data should not matter at this point, i.e. this simple visualization should connect to some IPC, which both simulator and real sensor-driver will use. Which one to connect to should be configurable.
- - Use python for this
-1. Add command line arguments to switch between constant value and random values for the simple simulator
-1. Use googles protobuf or similar for data sending
- - Important when exchanging data between different languages
- - Not really important in regards to exchanging data between different machines, as currently only localhost communication is considered
+1. Refine build process
+  1. Switch build tool chain from make to cmake
+  1. Use cmake to deploy 
+      - still needs to be decided if proper deployment makes sense at this point, but simple copying of executables and dependencies to a dedicated directory should be done at least
+ 1. intercorporate python and c++ building
+     - either use cmake to build/deploy python, or the other way around 
 1. Write up some documentation for the simple simulator
  1. This includes steps on how to get things working, eventually in a separate resource
 1. Move simulation implementation to a standalone (C++-)library
@@ -28,6 +17,11 @@
 
 ## Unordered List
 
+- use virtualenv for python
+- use a virtual machine to test deployment and execution
+ - this should integrate with using buildbots for building and then automatically deploy to a virtual machine
+- Add command line arguments to switch between constant value and random values for the simple simulator
+ - removed from the ordered list, as it's not really important
 - Check up on ./configure, make, make install
  - Look at e.g. the corresponding zeromq files
 - evaluate data-management solutions 
@@ -75,13 +69,29 @@
 
 ## Done
 
-- setup git as version control system
-- setup bugs everywhere as distributed issue manager 
-- First pass of logo as svg
-- Basic sensor simulator is working, sending a stream of fixed values over ipc (zmq)
- - Provides a stream of double values as a localhost ipc and tcp based (zmq-)publisher
-- Implement a very simple sensor data simulator, i.e. one that constantly delivers/reports the same static values
+1. setup git as version control system
+ setup bugs everywhere as distributed issue manager 
+1. First pass of logo as svg
+1. Basic sensor simulator is working, sending a stream of fixed values over ipc (zmq)
+ 1. Provides a stream of double values as a localhost ipc and tcp based (zmq-)publisher
+1. Implement a very simple sensor data simulator, i.e. one that constantly delivers/reports the same static values
  - First implementation will use a simple sensor that provides a single channel of raw double values
    - Value will be constant at first
  - This functionality will be time critical later, so use C++ here
  - This top incorporates some of the following steps, i.e. build mechanisms, threading and communication
+1. Get the build mechanisms running for the simple data simulator
+ 1. Create Makefile
+ 1. Get Debugging to work
+ 1. Find out how to properly link to dependencies (in linux only at first)
+1. Implement threading using C++11  threading
+ - This is primarily for sensor polling (which is used for the simulated sensor)
+ - Will also come into effect for the receiving side of a connection, especially for intra-process communication with callbacks
+1. Implement rudimentary access to the basic sensor data simulator
+ - Using IPC (hopefully 1-to-n communication is not hard to do)
+ - This should consider to be easily swappable to a real sensor(-system) (which is basically a given with IPC)
+1. Implement very simple (console?) output for the sensor data
+ - Note: That there is in fact a simulator providing the data should not matter at this point, i.e. this simple visualization should connect to some IPC, which both simulator and real sensor-driver will use. Which one to connect to should be configurable.
+ - Use python for this
+1. Use googles protobuf or similar for data sending
+ - Important when exchanging data between different languages
+ - Not really important in regards to exchanging data between different machines, as currently only localhost communication is considered
