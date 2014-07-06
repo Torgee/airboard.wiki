@@ -2,5 +2,5 @@ Welcome to the airboard wiki!
 
 things n'stuff
 
-- -> [ToDo](ToDo)
-- -> [Components](Components)
+- -> [ToDo_](ToDo)
+- -> [Components_](Components)
