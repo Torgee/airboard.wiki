@@ -4,8 +4,8 @@
 
 1. write up a very basic documentation (in Latex) on how the current version of programs work, i.e. how to:
  - build
- - start, configure, control and stop the 'simple_sensor' data server/provider
- - start, configure, control and stop the python 'receiver' and 'receiver_kivy' as well as the c++ based 'simple_receiver'
+ - configure, start, control and stop the 'simple_sensor' data server/provider
+ - configure, start, control and stop the python 'receiver' and 'receiver_kivy' as well as the c++ based 'simple_receiver'
  - note somewhere, that 'receiver_pygame' is deprecated
 1. Decide to apply the branching-scheme from that one webpage ... in short:
  1. Commits to Master are allways new versions
