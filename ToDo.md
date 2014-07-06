@@ -2,16 +2,25 @@
 
 ## Ordered List
 
+1. write up a very basic documentation on how the current version of programs work, i.e. how to:
+ - build
+ - start, configure, control and stop the 'simple_sensor' data server/provider
+ - start, configure, control and stop the python 'receiver' and 'receiver_kivy' as well as the c++ based 'simple_receiver'
+ - note somewhere, that 'receiver_pygame' is deprecated
 1. Refine build process
   1. Switch build tool chain from make to cmake
   1. Use cmake to deploy 
       - still needs to be decided if proper deployment makes sense at this point, but simple copying of executables and dependencies to a dedicated directory should be done at least
- 1. intercorporate python and c++ building
-     - either use cmake to build/deploy python, or the other way around 
+ 1. intercooporate python and c++ building
+     - either use cmake to build/deploy python, or the other way around
+1. Use proper way to parse command line arguments, especially in python
+ - c++ can be neglected for the moment, as it's likely that all c++ will be started from python at some point
 1. Write up some documentation for the simple simulator
  1. This includes steps on how to get things working, eventually in a separate resource
+1. Evaluate if cython can do all calculation heavy stuff that needs to be done
+ - the driver part, i.e. the part that provides 'raw' data, will most likely stay in c++, but mostly for practice
 1. Move simulation implementation to a standalone (C++-)library
- 1. This includes to get compiling working with linking
+ 1. This depends on getting compiling working with linking
  1. Also needs decision on how to handle the process of compiling, copying and then using libs
   - Problem here: where are differences for temporary builds and final install, this should be covered by general programming style-guides/conventions
 
