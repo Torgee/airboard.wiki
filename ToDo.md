@@ -7,6 +7,12 @@
  - start, configure, control and stop the 'simple_sensor' data server/provider
  - start, configure, control and stop the python 'receiver' and 'receiver_kivy' as well as the c++ based 'simple_receiver'
  - note somewhere, that 'receiver_pygame' is deprecated
+1. Decide to apply the branching-scheme from that one webpage ... in short:
+ 1. Commits to Master are allways new versions
+ 2. Use one side branch to develop the next version
+ 3. Use seperate side branches to develop major new features
+ 4. [link](http://nvie.com/posts/a-successful-git-branching-model/)
+1. Make the current version a proper 'version', e.g. '0.1' or something
 1. Refine build process
   1. Switch build tool chain from make to cmake
   1. Use cmake to deploy 
