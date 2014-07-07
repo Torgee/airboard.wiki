@@ -2,7 +2,7 @@
 
 ## Ordered List
 
-1. write up a very basic documentation (in Latex) on how the current version of programs work, i.e. how to:
+1. write up a very basic documentation (in Latex?) on how the current version of programs work, i.e. how to:
  - build
  - configure, start, control and stop the 'simple_sensor' data server/provider
  - configure, start, control and stop the python 'receiver' and 'receiver_kivy' as well as the c++ based 'simple_receiver'
