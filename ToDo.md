@@ -8,9 +8,9 @@
  - configure, start, control and stop the python 'receiver' and 'receiver_kivy' as well as the c++ based 'simple_receiver'
  - note somewhere, that 'receiver_pygame' is deprecated
 1. Decide to apply the branching-scheme from that one webpage ... in short:
- 1. Commits to Master are allways new versions
+ 1. Commits to Master are always new versions
  2. Use one side branch to develop the next version
- 3. Use seperate side branches to develop major new features
+ 3. Use separate side branches to develop major new features
  4. [link](http://nvie.com/posts/a-successful-git-branching-model/)
 1. Make the current version a proper 'version', e.g. '0.1' or something
 1. Refine build process
@@ -43,7 +43,7 @@
  - i.e. possibilities to store/access/find data sets of generated or recorded offline data to either post-process or refeed into the system
 - elaborate means to access the offline data in a way similar to real/online measurements
  - In the end, that just means to write a tool that reads offline data and provides them with the same mechanisms that the online simulator and the hardware driver use
- - Eventually, access to data could be possibly be either timing dependant (time goes by even when not polling the data), or independant, for debugging 
+ - Eventually, access to data could be possibly be either timing dependent (time goes by even when not polling the data), or independent, for debugging 
 - graphical data visualization (using the same way of access as the rudimentary visualization) 
  - offline and online visualization! 
 - look more into 'imusim' and see if that can be used or if there are critical limitations 
@@ -110,3 +110,4 @@
 1. Use googles protobuf or similar for data sending
  - Important when exchanging data between different languages
  - Not really important in regards to exchanging data between different machines, as currently only localhost communication is considered
+1. added .gitignore file to ignore generated files
