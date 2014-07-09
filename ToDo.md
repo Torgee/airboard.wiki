@@ -55,10 +55,8 @@
 - a nice addon would be to have the possibility to have an interactive visualization of the current IMU position which allows to move the imu virtually through mouse/keybord (or other) input. This could be useful to have a more immersive way to test the effects of imu input
  - Care for the imu driver triggering actions on this kind of interactive simulator! IMUCeption!!!
 - Check up on progress in available sensors, especially on pose estimation with RFID
-- Chechuot “atom” text editor
+- Checkout “atom” text editor
 - use github to push the git repo to 
-- Checkout 'gollum', as git based wiki, and its ability to be used distributively
- - Alternatively, use gitit as git-based wiki (and probably migrate this file and others)
 - setup buildbot (or similar) for deployment, testing, and so on
 - look into using trac or github for issues
 - look into some more android apps that work with the programs used for development
@@ -108,3 +106,6 @@
 1. Use googles protobuf or similar for data sending
  - Important when exchanging data between different languages
  - Not really important in regards to exchanging data between different machines, as currently only localhost communication is considered
+1. Checkout 'gollum', as git based wiki, and its ability to be used distributively
+ - Alternatively, use gitit as git-based wiki (and probably migrate this file and others)
+    - Not needed, gollum works fine for now!
