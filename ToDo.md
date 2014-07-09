@@ -21,8 +21,6 @@
      - either use cmake to build/deploy python, or the other way around
 1. Use proper way to parse command line arguments, especially in python
  - c++ can be neglected for the moment, as it's likely that all c++ will be started from python at some point
-1. Write up some documentation for the simple simulator
- 1. This includes steps on how to get things working, eventually in a separate resource
 1. Evaluate if cython can do all calculation heavy stuff that needs to be done
  - the driver part, i.e. the part that provides 'raw' data, will most likely stay in c++, but mostly for practice
 1. Move simulation implementation to a standalone (C++-)library
@@ -110,4 +108,3 @@
 1. Use googles protobuf or similar for data sending
  - Important when exchanging data between different languages
  - Not really important in regards to exchanging data between different machines, as currently only localhost communication is considered
-1. added .gitignore file to ignore generated files
