@@ -13,11 +13,11 @@
  3. Use separate side branches to develop major new features
 1. Make the current version a proper 'version', e.g. '0.1' or something
 1. Refine build process
-  1. Switch build tool chain from make to cmake
-  1. Use cmake to deploy 
-      - still needs to be decided if proper deployment makes sense at this point, but simple copying of executables and dependencies to a dedicated directory should be done at least
+ 1. Switch build tool chain from make to cmake
+ 1. Use cmake to deploy 
+   - still needs to be decided if proper deployment makes sense at this point, but simple copying of executables and dependencies to a dedicated directory should be done at least
  1. intercooporate python and c++ building
-     - either use cmake to build/deploy python, or the other way around
+   - either use cmake to build/deploy python, or the other way around
 1. Use proper way to parse command line arguments, especially in python
  - c++ can be neglected for the moment, as it's likely that all c++ will be started from python at some point
 1. Evaluate if cython can do all calculation heavy stuff that needs to be done
