@@ -68,14 +68,14 @@
  - qmake and autotools are not really considered
  - Also look into 'Dart' from KitWare
 - See into how to manage dependencies depending (…) on the target platform/OS
- - e.g. dlls for windows, su for linux
+ - e.g. dlls for windows, so for linux
 - Support for mobile devices?
  - Android (priority)
  - Raspberry Pi (already working for raspbian?)
  - iOS (who does really care)
 - Keep track of the development of Khronos Groups StreamInput
 - (sensor-) data interpolation
- - Sensors with equidistant sampling rate vs. (somewhat) unpredictable measurement- timestamps
+ - Sensors with equidistant sampling rate vs. (somewhat) unpredictable measurement-timestamps
 
 ## Done
 
