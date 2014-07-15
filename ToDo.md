@@ -109,4 +109,4 @@
  - configure, start, control and stop the python 'receiver' and 'receiver_kivy' as well as the c++ based 'simple_receiver'
  - note somewhere, that 'receiver_pygame' is deprecated
 1. Make the current version a proper 'version'
- - tagges as 'v0.1'
+ - tagged as 'v0.1'
