@@ -108,4 +108,5 @@
  - configure, start, control and stop the 'simple_sensor' data server/provider
  - configure, start, control and stop the python 'receiver' and 'receiver_kivy' as well as the c++ based 'simple_receiver'
  - note somewhere, that 'receiver_pygame' is deprecated
-1. Make the current version a proper 'version', e.g. '0.1' or something
+1. Make the current version a proper 'version'
+ - tagges as 'v0.1'
