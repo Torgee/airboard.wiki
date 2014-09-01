@@ -55,7 +55,8 @@
 - setup buildbot (or similar) for deployment, testing, and so on
 - look into using trac or github for issues
 - look into some more android apps that work with the programs used for development
-- doxygen or alternatives (reStructuredText?) for documentation
+- doxygen or alternatives (reStructuredText/Sphinx?) for documentation
+- switch (github) wiki to reStructuredText
 - Evaluate the 'high level' c++ interface for zeromq
 - Develop a way to make parametrization for finger-pose detection/interpretation
  - e.g. how many different sections, how wide, how deep etc
