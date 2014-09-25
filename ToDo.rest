@@ -113,7 +113,7 @@ Done
     * note somewhere, that 'receiver_pygame' is deprecated
 #. Make the current version a proper 'version'
     * tagged as 'v0.1'
-#. Decided to apply the branching-scheme from that one [webpage](http://nvie.com/posts/a-successful-git-branching-model/) ... in short:
+#. Decided to apply the branching-scheme from that one http://nvie.com/posts/a-successful-git-branching-model/ ... in short:
     #. Commits to Master are always new versions
     #. Use one side branch to develop the next version
     #. Use separate side branches to develop major new features
