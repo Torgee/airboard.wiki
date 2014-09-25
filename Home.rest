@@ -1,0 +1,10 @@
+Welcome to the airboard wiki!
+=============================
+
+things n'stuff
+--------------
+
+- `<ToDo>`_
+- `<Components>`_
+- `<Overview>`_
+- `<RelatedWork>`_
