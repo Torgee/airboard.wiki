@@ -2,12 +2,8 @@
 
 ## Ordered List
 
-1. Implement getting tmp-dir for ipc-port in c++ (simple_sensor), most probably using std::getenv()
- - And write a proper test for it!
-1. Decide to apply the branching-scheme from that one [webpage](http://nvie.com/posts/a-successful-git-branching-model/) ... in short:
- 1. Commits to Master are always new versions
- 2. Use one side branch to develop the next version
- 3. Use separate side branches to develop major new features
+1. (done) Implement getting tmp-dir for ipc-port in c++ (simple_sensor), most probably using std::getenv()
+ - (open) And write a proper test for it!
 1. Refine build process
  1. Switch build tool chain from make to cmake
  1. Use cmake to deploy 
@@ -113,3 +109,7 @@
  - note somewhere, that 'receiver_pygame' is deprecated
 1. Make the current version a proper 'version'
  - tagged as 'v0.1'
+1. Decided to apply the branching-scheme from that one [webpage](http://nvie.com/posts/a-successful-git-branching-model/) ... in short:
+ 1. Commits to Master are always new versions
+ 2. Use one side branch to develop the next version
+ 3. Use separate side branches to develop major new features
