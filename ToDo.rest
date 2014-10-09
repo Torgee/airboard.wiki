@@ -24,6 +24,7 @@ Ordered List
 Unordered List
 --------------
 
+* pylint and resp. code-check for python/c++
 * convert v0.1 documentation from markdown to Latex?
 * use virtualenv for python
 * use a virtual machine to test deployment and execution
