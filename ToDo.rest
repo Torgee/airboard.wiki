@@ -24,6 +24,8 @@ Ordered List
 Unordered List
 --------------
 
+* vispy for visualization
+
 * pylint and resp. code-check for python/c++
 * convert v0.1 documentation from markdown to Latex?
 * use virtualenv for python
@@ -52,7 +54,7 @@ Unordered List
     * Care for the imu driver triggering actions on this kind of interactive simulator! IMUCeption!!!
 * Check up on progress in available sensors, especially on pose estimation with RFID
 * Checkout “atom” text editor
-* setup buildbot (or similar) for deployment, testing, and so on
+* setup buildbot (or similar, e.g. jenkins) for deployment, testing, and so on (a.k.a. Continuous Integration)
 * look into using trac or github for issues
 * look into some more android apps that work with the programs used for development
 * doxygen or alternatives (reStructuredText/Sphinx?) for documentation
