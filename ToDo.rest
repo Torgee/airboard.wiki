@@ -54,7 +54,7 @@ Unordered List
 * Check up on progress in available sensors, especially on pose estimation with RFID
 * Checkout “atom” text editor
 * setup buildbot (or similar, e.g. jenkins) for deployment, testing, and so on (a.k.a. Continuous Integration)
-* look into using trac or github for issues
+* look into using trac, allura or github for issues
 * look into some more android apps that work with the programs used for development
 * doxygen or alternatives (reStructuredText/Sphinx?) for documentation
 * switch (github) wiki to reStructuredText
