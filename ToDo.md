@@ -25,7 +25,7 @@
 
 ## Unordered List
 
-- convert v0.1 documentation from markdown to Latex?
+- convert v0.1 documentation from markdown to Latex? or reStructuredText?
 - use virtualenv for python
 - use a virtual machine to test deployment and execution
  - this should integrate with using buildbots for building and then automatically deploy to a virtual machine
@@ -33,6 +33,7 @@
  - removed from the ordered list, as it's not really important
 - Check up on ./configure, make, make install
  - Look at e.g. the corresponding zeromq files
+ - but rather look into cmake!
 - evaluate data-management solutions 
  - i.e. possibilities to store/access/find data sets of generated or recorded offline data to either post-process or refeed into the system
 - elaborate means to access the offline data in a way similar to real/online measurements
